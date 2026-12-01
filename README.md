@@ -2,8 +2,6 @@
 
 A Claude skill that subtitles a video in another language. Give Claude a video, tell it what language is spoken and what language you want, and you get the video back with translated captions burned in. You also get the paper trail an editor needs to check the work.
 
-![Word-highlighted English captions over Spanish speech](docs/example-word-highlight.jpg)
-
 ## What it does
 
 - **Transcribes** the speech locally with [faster-whisper](https://github.com/SYSTRAN/faster-whisper), with word-level timestamps.
@@ -12,8 +10,6 @@ A Claude skill that subtitles a video in another language. Give Claude a video, 
 - **Highlights each word as it is spoken** (optional). In a translation, the highlighted word is the translated word that matches what is being said at that moment.
 - **Lets you size and place the captions**: bigger or smaller, and bottom, lower third, center, top or any height you choose.
 - **Hands over a review trail**: SRTs for any editor, plus a review sheet listing every caption next to the words it came from, with ASR confidence, reading speed and flags.
-
-![On-screen text translated beneath the original title card](docs/example-on-screen-text.jpg)
 
 ## What you get back
 
